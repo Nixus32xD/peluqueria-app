@@ -47,7 +47,7 @@ const assign = (appointmentId, barberId) => {
                     <div
                         v-for="appointment in pendingAppointments"
                         :key="appointment.id"
-                        class="rounded-[1.75rem] border border-white/10 bg-white/10 p-4"
+                        class="mostache-dark-card p-4"
                     >
                         <div class="flex flex-wrap items-center gap-3">
                             <StatusBadge :status="appointment.status" />
@@ -56,7 +56,7 @@ const assign = (appointmentId, barberId) => {
                             </p>
                         </div>
                         <h4 class="mt-3 text-lg font-semibold text-white">{{ appointment.customer_name_snapshot }}</h4>
-                        <p class="mt-1 text-sm text-stone-300">
+                        <p class="mt-1 text-sm mostache-muted-light">
                             {{ appointment.services.map((service) => service.service_name_snapshot).join(', ') }}
                         </p>
                         <div class="mt-4 flex flex-wrap gap-3">
@@ -71,7 +71,7 @@ const assign = (appointmentId, barberId) => {
                             </button>
                         </div>
                     </div>
-                    <p v-if="!pendingAppointments.length" class="text-sm text-stone-300">No hay turnos pendientes.</p>
+                    <p v-if="!pendingAppointments.length" class="text-sm mostache-muted-light">No hay turnos pendientes.</p>
                 </div>
             </SectionCard>
 

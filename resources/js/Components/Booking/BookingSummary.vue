@@ -43,7 +43,7 @@ const totalMinutes = computed(() =>
             <h3 class="mt-2 font-serif text-2xl font-semibold text-white">Tu reserva</h3>
         </div>
 
-        <div class="space-y-2 text-sm text-stone-300">
+        <div class="space-y-2 text-sm mostache-muted-light">
             <div class="flex items-center justify-between gap-4">
                 <span>Servicios</span>
                 <span class="text-right">{{ selectedServices.map((service) => service.name).join(', ') || 'Sin seleccionar' }}</span>
@@ -62,7 +62,7 @@ const totalMinutes = computed(() =>
             </div>
         </div>
 
-        <div class="rounded-[1.75rem] border border-white/10 bg-white/10 px-4 py-4">
+        <div class="mostache-dark-card px-4 py-4">
             <p class="text-xs uppercase tracking-[0.2em] text-[#d2b38c]">Total estimado</p>
             <p class="mt-1 text-3xl font-black text-[#f1dfc7]">${{ totalPrice }}</p>
         </div>

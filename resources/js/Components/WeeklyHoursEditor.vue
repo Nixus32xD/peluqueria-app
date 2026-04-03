@@ -80,7 +80,7 @@ const updateInterval = (dayOfWeek, index, key, value) => {
         <div
             v-for="day in days"
             :key="day.value"
-            class="rounded-[1.75rem] border border-stone-200 bg-stone-50/80 p-4"
+            class="mostache-soft-card p-4"
         >
             <div class="flex items-center justify-between gap-4">
                 <div class="font-semibold text-stone-900">{{ day.label }}</div>
@@ -105,7 +105,7 @@ const updateInterval = (dayOfWeek, index, key, value) => {
                         class="mostache-input"
                         @input="updateInterval(day.value, index, fieldNames.start, $event.target.value)"
                     />
-                    <span class="text-sm text-stone-500">a</span>
+                    <span class="text-sm font-medium text-stone-700">a</span>
                     <input
                         :value="interval[fieldNames.end]"
                         type="time"
@@ -122,7 +122,7 @@ const updateInterval = (dayOfWeek, index, key, value) => {
                 </div>
                 <p
                     v-if="!(modelValue.find((entry) => entry.day_of_week === day.value)?.intervals || []).length"
-                    class="text-sm text-stone-500"
+                    class="text-sm text-stone-700"
                 >
                     Sin horarios configurados.
                 </p>

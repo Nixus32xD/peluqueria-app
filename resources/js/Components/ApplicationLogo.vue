@@ -18,7 +18,6 @@ const markClasses = computed(() =>
         : 'bg-stone-950 text-amber-300 shadow-stone-950/10',
 );
 
-const eyebrowClasses = computed(() => (props.inverted ? 'text-stone-300' : 'text-stone-500'));
 const nameClasses = computed(() => (props.inverted ? 'text-white' : 'text-stone-950'));
 </script>
 
@@ -33,8 +32,7 @@ const nameClasses = computed(() => (props.inverted ? 'text-white' : 'text-stone-
             M
         </span>
         <div v-if="!compact" class="leading-none">
-            <p :class="['text-[0.65rem] font-semibold uppercase tracking-[0.34em]', eyebrowClasses]">Barber studio</p>
-            <p :class="['mt-1 font-serif text-2xl font-semibold tracking-[0.08em]', nameClasses]">MOUSTACHE BARBER CLUB</p>
+            <p :class="['font-serif text-2xl font-semibold tracking-[0.08em]', nameClasses]">MOUSTACHE BARBER CLUB</p>
         </div>
     </div>
 </template>

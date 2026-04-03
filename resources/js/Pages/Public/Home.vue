@@ -90,7 +90,7 @@ const activePromotions = computed(() => props.promotions.slice(0, 3));
             <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(180,83,9,0.16),_transparent_42%)]"></div>
             <div class="mx-auto grid max-w-7xl items-start gap-12 px-6 py-20 lg:grid-cols-[1.05fr_0.95fr]">
                 <div class="relative">
-                    <div class="inline-flex rounded-full border border-amber-200/80 bg-white/70 px-4 py-2 text-xs font-semibold uppercase tracking-[0.24em] text-amber-900 shadow-sm">
+                    <div class="inline-flex rounded-full border border-amber-200/80 bg-white/85 px-4 py-2 text-xs font-semibold uppercase tracking-[0.24em] text-amber-900 shadow-sm">
                         Tropero Sosa, Maipu, Mendoza
                     </div>
                     <h1 class="mt-8 max-w-3xl font-serif text-5xl leading-tight text-stone-950 md:text-6xl">
@@ -114,27 +114,27 @@ const activePromotions = computed(() => props.promotions.slice(0, 3));
                             :href="secondaryAction.href"
                             :target="secondaryAction.external ? '_blank' : undefined"
                             rel="noreferrer"
-                            class="rounded-full border border-stone-300 bg-white/70 px-7 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-stone-700 transition hover:bg-white"
+                            class="rounded-full border border-stone-300 bg-white/85 px-7 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-stone-800 transition hover:bg-white"
                         >
                             {{ secondaryAction.label }}
                         </component>
                     </div>
 
                     <div class="mt-10 grid gap-4 sm:grid-cols-3">
-                        <div class="rounded-[1.75rem] border border-stone-200/80 bg-white/75 p-5 shadow-sm">
-                            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-stone-500">Servicios</p>
+                        <div class="mostache-soft-card p-5">
+                            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-stone-600">Servicios</p>
                             <p class="mt-2 text-3xl font-black text-stone-950">{{ props.services.length }}</p>
-                            <p class="mt-2 text-sm text-stone-600">Precios visibles y actualizables.</p>
+                            <p class="mt-2 text-sm text-stone-700">Precios visibles y actualizables.</p>
                         </div>
-                        <div class="rounded-[1.75rem] border border-stone-200/80 bg-white/75 p-5 shadow-sm">
-                            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-stone-500">Equipo</p>
+                        <div class="mostache-soft-card p-5">
+                            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-stone-600">Equipo</p>
                             <p class="mt-2 text-3xl font-black text-stone-950">{{ props.barbers.length }}</p>
-                            <p class="mt-2 text-sm text-stone-600">Peluqueros con agenda variable.</p>
+                            <p class="mt-2 text-sm text-stone-700">Peluqueros con agenda variable.</p>
                         </div>
-                        <div class="rounded-[1.75rem] border border-stone-200/80 bg-white/75 p-5 shadow-sm">
-                            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-stone-500">Reserva</p>
+                        <div class="mostache-soft-card p-5">
+                            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-stone-600">Reserva</p>
                             <p class="mt-2 text-3xl font-black text-stone-950">Online</p>
-                            <p class="mt-2 text-sm text-stone-600">Con peluquero o sin preferencia.</p>
+                            <p class="mt-2 text-sm text-stone-700">Con peluquero o sin preferencia.</p>
                         </div>
                     </div>
                 </div>
@@ -145,19 +145,19 @@ const activePromotions = computed(() => props.promotions.slice(0, 3));
                         <div class="relative">
                             <ApplicationLogo inverted />
                             <div class="mt-10 grid gap-4 sm:grid-cols-2">
-                                <div class="rounded-[1.75rem] bg-white/10 p-5">
-                                    <p class="text-xs uppercase tracking-[0.24em] text-stone-400">Horarios</p>
+                                <div class="mostache-dark-card p-5">
+                                    <p class="text-xs uppercase tracking-[0.24em] text-stone-200">Horarios</p>
                                     <p class="mt-2 text-lg font-semibold">Lun a Mie cortado</p>
-                                    <p class="text-stone-300">09:00-13:00 / 16:00-20:00</p>
+                                    <p class="mostache-muted-light">09:00-13:00 / 16:00-20:00</p>
                                 </div>
-                                <div class="rounded-[1.75rem] bg-white/10 p-5">
-                                    <p class="text-xs uppercase tracking-[0.24em] text-stone-400">Horarios</p>
+                                <div class="mostache-dark-card p-5">
+                                    <p class="text-xs uppercase tracking-[0.24em] text-stone-200">Horarios</p>
                                     <p class="mt-2 text-lg font-semibold">Jue a Sab corrido</p>
-                                    <p class="text-stone-300">09:00-19:00</p>
+                                    <p class="mostache-muted-light">09:00-19:00</p>
                                 </div>
                             </div>
-                            <div class="mt-4 rounded-[1.75rem] bg-white/10 p-5">
-                                <p class="text-xs uppercase tracking-[0.24em] text-stone-400">Direccion</p>
+                            <div class="mostache-dark-card mt-4 p-5">
+                                <p class="text-xs uppercase tracking-[0.24em] text-stone-200">Direccion</p>
                                 <p class="mt-2 text-lg font-semibold">
                                     {{ props.settings.address_line }}, {{ props.settings.city }}, {{ props.settings.state }}
                                 </p>
@@ -196,7 +196,7 @@ const activePromotions = computed(() => props.promotions.slice(0, 3));
                         <div
                             v-for="service in props.services"
                             :key="service.id"
-                            class="rounded-[1.75rem] border border-stone-200 bg-stone-50/80 p-5"
+                            class="mostache-soft-card p-5"
                         >
                             <div class="flex items-start justify-between gap-4">
                                 <div>
@@ -221,15 +221,15 @@ const activePromotions = computed(() => props.promotions.slice(0, 3));
                         <div
                             v-for="promotion in activePromotions"
                             :key="promotion.id"
-                            class="rounded-[1.75rem] bg-white/10 p-5"
+                            class="mostache-dark-card p-5"
                         >
                             <p class="text-xs font-semibold uppercase tracking-[0.18em] text-amber-300">
                                 {{ promotion.subtitle || 'Promo vigente' }}
                             </p>
                             <h3 class="mt-2 text-lg font-semibold text-white">{{ promotion.title }}</h3>
-                            <p class="mt-2 text-sm leading-6 text-stone-300">{{ promotion.body }}</p>
+                            <p class="mt-2 text-sm leading-6 mostache-muted-light">{{ promotion.body }}</p>
                         </div>
-                        <p v-if="!activePromotions.length" class="text-sm text-stone-300">
+                        <p v-if="!activePromotions.length" class="text-sm mostache-muted-light">
                             No hay promociones activas por ahora.
                         </p>
                     </div>
@@ -254,7 +254,7 @@ const activePromotions = computed(() => props.promotions.slice(0, 3));
                         <div
                             v-for="barber in props.barbers"
                             :key="barber.id"
-                            class="rounded-[1.75rem] border border-stone-200 bg-stone-50/80 p-5"
+                            class="mostache-soft-card p-5"
                         >
                             <div class="flex items-center gap-3">
                                 <span class="h-3 w-3 rounded-full" :style="{ backgroundColor: barber.color }"></span>

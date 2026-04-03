@@ -35,7 +35,7 @@ defineProps({
                 <SectionCard class="mostache-panel-dark">
                     <p class="text-xs font-semibold uppercase tracking-[0.24em] text-[#d2b38c]">MOUSTACHE BARBER CLUB</p>
                     <h3 class="mt-3 font-serif text-3xl font-semibold text-white">Configuracion personal</h3>
-                    <p class="mt-4 max-w-2xl text-sm leading-7 text-stone-300">
+                    <p class="mt-4 max-w-2xl text-sm leading-7 mostache-muted-light-strong">
                         Aqui puedes actualizar tus datos de contacto, cambiar la clave y cerrar la cuenta si hace falta.
                     </p>
                 </SectionCard>

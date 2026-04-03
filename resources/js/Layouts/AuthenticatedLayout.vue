@@ -101,7 +101,7 @@ const roleLabel = computed(() => {
 const linkClasses = (patterns) =>
     patterns.some((pattern) => route().current(pattern))
         ? 'rounded-full bg-stone-950 px-4 py-2 text-sm font-semibold text-amber-300 shadow-lg shadow-stone-950/10'
-        : 'rounded-full px-4 py-2 text-sm font-semibold text-stone-700 transition hover:bg-white/80 hover:text-stone-950';
+        : 'rounded-full px-4 py-2 text-sm font-semibold text-stone-800 transition hover:bg-white/90 hover:text-stone-950';
 </script>
 
 <template>
@@ -136,7 +136,7 @@ const linkClasses = (patterns) =>
                         </div>
                         <Link
                             :href="route('profile.edit')"
-                            class="rounded-full border border-stone-300 bg-white/70 px-4 py-2 text-sm font-semibold text-stone-700 transition hover:bg-white"
+                            class="rounded-full border border-stone-300 bg-white/85 px-4 py-2 text-sm font-semibold text-stone-800 transition hover:bg-white"
                         >
                             Perfil
                         </Link>
@@ -152,7 +152,7 @@ const linkClasses = (patterns) =>
 
                     <button
                         type="button"
-                        class="inline-flex items-center justify-center rounded-2xl border border-stone-300 bg-white/70 p-2 text-stone-700 transition hover:bg-white lg:hidden"
+                        class="inline-flex items-center justify-center rounded-2xl border border-stone-300 bg-white/85 p-2 text-stone-800 transition hover:bg-white lg:hidden"
                         @click="showingNavigationDropdown = !showingNavigationDropdown"
                     >
                         <svg class="h-6 w-6" stroke="currentColor" fill="none" viewBox="0 0 24 24">
@@ -186,7 +186,7 @@ const linkClasses = (patterns) =>
                         </Link>
                     </div>
 
-                    <div class="mt-4 rounded-[1.75rem] border border-stone-200 bg-white/75 p-4">
+                    <div class="mt-4 rounded-[1.75rem] border border-stone-200 bg-white/90 p-4">
                         <div class="flex items-center justify-between gap-4">
                             <div>
                                 <p class="text-xs font-semibold uppercase tracking-[0.24em] text-amber-700">{{ roleLabel }}</p>
@@ -201,7 +201,7 @@ const linkClasses = (patterns) =>
                         <div class="mt-4 flex flex-wrap gap-3">
                             <Link
                                 :href="route('profile.edit')"
-                                class="rounded-full border border-stone-300 bg-white px-4 py-2 text-sm font-semibold text-stone-700"
+                                class="rounded-full border border-stone-300 bg-white px-4 py-2 text-sm font-semibold text-stone-800"
                             >
                                 Perfil
                             </Link>

@@ -47,7 +47,7 @@ const panelLabel = computed(() => {
                     <template v-else>
                         <Link
                             :href="route('login')"
-                            class="rounded-full border border-stone-300 bg-white/70 px-5 py-2.5 text-sm font-semibold text-stone-700 transition hover:bg-white"
+                            class="rounded-full border border-stone-300 bg-white/85 px-5 py-2.5 text-sm font-semibold text-stone-800 transition hover:bg-white"
                         >
                             Ingresar
                         </Link>

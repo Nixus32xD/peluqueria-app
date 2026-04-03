@@ -83,16 +83,16 @@ const quickActions = [
                 <SectionCard class="overflow-hidden bg-stone-950 text-stone-50">
                     <p class="text-xs font-semibold uppercase tracking-[0.24em] text-amber-300">MOUSTACHE BARBER CLUB</p>
                     <h3 class="mt-3 text-3xl font-semibold text-white">Revision general del negocio</h3>
-                    <p class="mt-4 max-w-2xl text-sm leading-7 text-stone-300">
+                    <p class="mt-4 max-w-2xl text-sm leading-7 mostache-muted-light-strong">
                         Como dueno entras directo a control y seguimiento: turnos, equipo, precios, promociones y contenido del sitio.
                     </p>
                     <div class="mt-8 grid gap-4 md:grid-cols-3">
                         <div
                             v-for="card in statsCards"
                             :key="card.key"
-                            class="rounded-[1.75rem] bg-white/10 p-5"
+                            class="mostache-dark-card p-5"
                         >
-                            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-stone-400">{{ card.label }}</p>
+                            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-stone-200">{{ card.label }}</p>
                             <p class="mt-3 text-3xl font-black text-white">{{ card.value }}</p>
                         </div>
                     </div>

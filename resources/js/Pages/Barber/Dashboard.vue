@@ -46,7 +46,7 @@ const updateOutcome = (appointmentId, status) => {
                         <div
                             v-for="appointment in appointments"
                             :key="appointment.id"
-                            class="rounded-[1.75rem] border border-stone-200 bg-stone-50/80 p-4"
+                            class="mostache-soft-card p-4"
                         >
                             <div class="flex flex-wrap items-center gap-3">
                                 <StatusBadge :status="appointment.status" />
@@ -91,7 +91,7 @@ const updateOutcome = (appointmentId, status) => {
                         <div
                             v-for="appointment in pendingAppointments"
                             :key="appointment.id"
-                            class="rounded-[1.75rem] border border-white/10 bg-white/10 p-4"
+                            class="mostache-dark-card p-4"
                         >
                             <div class="flex flex-wrap items-center gap-3">
                                 <StatusBadge :status="appointment.status" />
@@ -100,7 +100,7 @@ const updateOutcome = (appointmentId, status) => {
                                 </p>
                             </div>
                             <h4 class="mt-3 text-lg font-semibold text-white">{{ appointment.customer_name_snapshot }}</h4>
-                            <p class="mt-1 text-sm text-stone-300">
+                            <p class="mt-1 text-sm mostache-muted-light">
                                 {{ appointment.services.map((service) => service.service_name_snapshot).join(', ') }}
                             </p>
                             <button
@@ -111,7 +111,7 @@ const updateOutcome = (appointmentId, status) => {
                                 Tomar turno
                             </button>
                         </div>
-                        <p v-if="!pendingAppointments.length" class="text-sm text-stone-300">
+                        <p v-if="!pendingAppointments.length" class="text-sm mostache-muted-light">
                             No hay pendientes compatibles por ahora.
                         </p>
                     </div>

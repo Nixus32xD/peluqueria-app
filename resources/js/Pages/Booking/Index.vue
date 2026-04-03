@@ -163,7 +163,7 @@ const submit = () => {
                 />
 
                 <SectionCard class="bg-stone-950 text-stone-50">
-                    <p class="text-sm leading-7 text-stone-300">
+                    <p class="text-sm leading-7 mostache-muted-light-strong">
                         Si eliges un peluquero especifico y el horario esta libre, el turno queda confirmado. Si reservas sin preferencia, el turno queda pendiente hasta asignacion manual.
                     </p>
                     <button
